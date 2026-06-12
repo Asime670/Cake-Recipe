@@ -1,0 +1,110 @@
+/* index.css - Styling for the homepage */
+
+/* Base reset for consistent styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body font and color setup */
+body {
+    font-family: 'Georgia', 'Garamond', serif;
+    background-color: #fcfaf8;
+    color: #404040;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header styling with a modern bakery vibe */
+header {
+    background-color: #A4A400; /* Matching the theme color */
+    color: white;
+    text-align: center;
+    padding: 64px 32px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-family: 'Lucida Sans Unicode', 'Helvetica', 'Arial', sans-serif;
+    font-size: 48px;
+    margin-bottom: 16px;
+    letter-spacing: 0.25em; /* Required letter spacing for headings */
+}
+
+header p {
+    font-size: 19px;
+    font-style: italic;
+}
+
+/* Main content area */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 16px;
+}
+
+/* Featured section styling */
+.featured {
+    background: white;
+    padding: 48px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+.featured h2 {
+    font-family: 'Lucida Sans Unicode', 'Helvetica', 'Arial', sans-serif;
+    color: #A4A400;
+    margin-bottom: 16px;
+    letter-spacing: 0.25em; /* Required letter spacing for headings */
+}
+
+.featured p {
+    margin-bottom: 32px;
+    font-size: 18px;
+}
+
+/* Button styling for modern look */
+.btn {
+    display: inline-block;
+    background-color: #A4A400;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-family: 'Lucida Sans Unicode', 'Helvetica', 'Arial', sans-serif;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #8a8a00;
+    transform: translateY(-2px);
+}
+
+/* Footer styling */
+footer {
+    background-color: #404040;
+    color: white;
+    text-align: center;
+    padding: 24px;
+    margin-top: auto;
+}
+
+/* Responsive adjustments for mobile devices */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+    
+    .featured {
+        padding: 32px 24px;
+    }
+}

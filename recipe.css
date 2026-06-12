@@ -1,0 +1,139 @@
+/* recipe.css - Styling for the pie recipe page */
+
+/* Body Styling */
+body {
+    color: #404040;
+    background-color: white;
+    font-family: 'Georgia', 'Garamond', serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Headings Configuration */
+h1, h2, h3, h4, h5, h6 {
+    color: #A4A400;
+    background-color: #F0F0F0;
+    font-family: 'Lucida Sans Unicode', 'Helvetica', 'Arial', sans-serif;
+    letter-spacing: 0.25em; /* Extra feature requirement */
+    padding: 8px;
+}
+
+/* Main heading specifically centered */
+h1 {
+    text-align: center;
+    margin: 0;
+    padding: 24px;
+}
+
+/* Layout container */
+main {
+    max-width: 800px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+/* Image styling */
+.main-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.intro p {
+    font-size: 18px;
+    margin-bottom: 32px;
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #ccc;
+    margin: 32px 0 16px 0;
+}
+
+/* Lists styling */
+.ingredients ul {
+    list-style-type: disc;
+    padding-left: 32px;
+    margin-bottom: 32px;
+}
+
+.ingredients li {
+    margin-bottom: 4px;
+}
+
+.directions ol {
+    padding-left: 32px;
+    margin-bottom: 32px;
+}
+
+.directions ul {
+    list-style-type: circle;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.directions li {
+    margin-bottom: 4px;
+}
+
+/* Tooltip (abbr) styling */
+abbr[title] {
+    border-bottom: 1px dotted #A4A400;
+    cursor: help;
+    text-decoration: none;
+}
+
+/* User comments styling requirement */
+.comments .comment {
+    background-color: #FFFFA8;
+    font-style: italic;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.comments .author {
+    text-align: right;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+/* Links and footer section styling */
+.footer-links {
+    text-align: center;
+}
+
+.footer-links p {
+    margin-bottom: 16px;
+}
+
+.footer-links a {
+    color: #A4A400;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Validators styling */
+.validators {
+    display: flex;
+    justify-content: center;
+    gap: 220px;
+    margin-top: 16px;
+}
+
+.validators img {
+    border: none;
+    width: 100px;
+    height: 90px;
+}
+
+/* Copyright section (footer) styling */
+footer {
+    text-align: center;
+    padding: 24px;
+    margin-top: 32px;
+    font-size: 14px;
+}
